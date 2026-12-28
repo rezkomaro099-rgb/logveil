@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "logveil"
+version = "0.1.0"
+description = "Strip ANSI escapes and redact common credentials from local logs"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [
+  {name = "logveil contributors"}
+]
+keywords = ["logs", "redaction", "security", "cli", "ansi"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Security",
+  "Topic :: System :: Logging"
+]
+
+dependencies = []
+
+[project.scripts]
+logveil = "logveil.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
