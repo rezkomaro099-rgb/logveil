@@ -12,6 +12,8 @@ Pattern coverage is intentionally conservative. Unusual credential formats, secr
 
 ## Install locally
 
+> **PyPI name warning:** This project is not published on PyPI as `logveil`. That name belongs to an unrelated package. Do not run `pip install logveil` expecting this repository; use the checkout instructions below.
+
 This repository is not claiming a PyPI release. From a checkout, install the command in an isolated environment:
 
 ```console
